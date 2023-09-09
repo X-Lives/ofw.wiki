@@ -1,7 +1,7 @@
-## 已实现的功能 OFW_fi_XXX_XXX.xxx
+## 已实现的功能 OFW_fi_XXX.xxx
 > OFW已**实现并实装**的功能。
 
-## 待实现的功能 OFW_fu_XXX_XXX.xxx
+## 待实现的功能 OFW_fu_XXX.xxx
 > OFW还在**设想**或**测试**或**未实装**阶段的功能。
 
 ### 世界事件 Wt
