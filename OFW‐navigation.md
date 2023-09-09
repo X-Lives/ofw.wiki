@@ -4,7 +4,7 @@
 ## 待实现的功能 OFW_fu_XXX
 > OFW还在**设想**或**测试**或**未实装**阶段的功能。
 
-- **地理位置**（[经纬度](http://ofw.yzy3.top/index.php/2023/05/27/coordinates/ "经纬度")）
+- **地理位置**（[经纬度](https://github.com/is52hertz/ofw/wiki/OFW_fu_Coordinates)）
 - **时间**（流速、腐烂）
 - **光照系统**（昼夜交替现象）
 - **气候** （天气）
