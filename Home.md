@@ -1,4 +1,13 @@
 # OFW wiki
+### Ofw 1.0 构想 (早期版本)
+> _仿 OneHourOneLife 游戏设计。_
+## 概述
+`OneHourOneLife` 的改进版本，使用更先进的渲染和新的代码书写方式。
+
+---
+### Ofw-早期构想
+_旧版本将受到标记_
+
 [OFW（Omnifarious World）并核世界](http://ofw.yzy3.top/)
 > _OFW是一场冒险，一次冲动，相信也是一场不朽的胜利_  
 >   
